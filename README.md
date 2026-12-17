@@ -14,7 +14,7 @@ Está bastante vibecodeado, si ves algo raro o tienes alguna duda puedes pregunt
 
 ## 👥 Equipo
 
-- **Iago Leis** — Desarrollo principal · [GitHub](https://github.com/iago-leis)
+- **Iago Leis** — Desarrollo principal · [GitHub](https://github.com/iagolays)
 - **Nuria Guerra** — StudyOS y colaboración · [GitHub](https://github.com/nuriaguerra/nuriaguerra)
 
 ---
@@ -31,7 +31,7 @@ No requiere instalación ni dependencias. Lo más sencillo y recomendable es cre
 
 **1. Clona el repositorio:**
 ```bash
-git clone https://github.com/iago-leis/LevelTasksUp.git
+git clone https://github.com/iagolays/LevelUpTasks.git
 cd LevelTasksUp
 ```
 
