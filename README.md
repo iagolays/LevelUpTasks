@@ -32,7 +32,7 @@ No requiere instalación ni dependencias. Lo más sencillo y recomendable es cre
 **1. Clona el repositorio:**
 ```bash
 git clone https://github.com/iagolays/LevelUpTasks.git
-cd LevelTasksUp
+cd LevelUpTasks
 ```
 
 **2. Lanza un servidor local:**
