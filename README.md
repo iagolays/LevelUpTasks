@@ -6,9 +6,9 @@
 
 ---
 
-Es un proyecto **para aprender**, no pretende ser perfecto ni mucho menos, es una forma de pasar el tiempo y formarme en aspectos que la carrera (al menos por ahora) no cubre.
+Es un proyecto **para aprender**: me sirve para practicar cosas que la carrera, al menos por ahora, no cubre. Está hecho con ayuda de IA y sigue en desarrollo.
 
-Está bastante vibecodeado, si ves algo raro o tienes alguna duda puedes preguntar sin fallo (otra cosa es q esté capacitado para resolver la duda)
+Si ves algo raro o tienes alguna duda, puedes abrir un [issue](https://github.com/iagolays/LevelUpTasks/issues).
 
 ---
 
